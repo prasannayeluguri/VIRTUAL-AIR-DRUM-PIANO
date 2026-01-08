@@ -115,7 +115,7 @@ Move left ↔ right to select instruments or notes
 Press `q` to exit
 
 ### 8️⃣ 👩‍💻 Author
-Devika Polavarapu,
+Yeluguri Gnana Prasanna,
  B.Tech – Information Technology
 
 Interests:
@@ -125,5 +125,6 @@ AI & Human–Computer Interaction
 
 Real-world software systems
 
-🔗 GitHub: https://github.com/devikapolavarapu
+🔗 GitHub:https://github.com/prasannayeluguri
+
 
